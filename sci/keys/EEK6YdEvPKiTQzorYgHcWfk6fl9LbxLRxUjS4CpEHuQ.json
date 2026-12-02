@@ -1,0 +1,1 @@
+{"schema":"sci-key-claim/0.1","public_key":{"kty":"OKP","crv":"Ed25519","x":"EEK6YdEvPKiTQzorYgHcWfk6fl9LbxLRxUjS4CpEHuQ"},"account":{"type":"github","id":"ag8"},"expires":"2027-03-02T05:30:19Z","name":"Andrew G"}
